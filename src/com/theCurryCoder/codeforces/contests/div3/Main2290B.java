@@ -11,7 +11,7 @@ public class Main2290B {
         int n = Integer.parseInt(in.readLine());
         int count = 0;
         StringBuilder res = new StringBuilder();
-        //This is the Intilal Commit 
+        //This is the Intilal Commit
 
         for (int i = 0; i < n; i++) {
             count = 0;
